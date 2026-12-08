@@ -46,7 +46,7 @@ mark{background:var(--gold);color:var(--c1);padding:0 .18em;-webkit-box-decorati
 .hero .ph{aspect-ratio:4/5;max-height:34rem;width:100%}
 .hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .hero .cta{width:100%;max-width:27rem}
-@media(min-width:900px){.hero{min-height:36rem;display:flex;align-items:center}.hero .tx{width:min(1160px,100% - 2.5rem);margin:0 auto;padding:5rem 0;padding-right:46%}.hero .ph{position:absolute;right:0;top:0;bottom:0;width:42%;max-height:none;aspect-ratio:auto}.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--c1),transparent 28%)}}
+@media(min-width:900px){.hero{min-height:36rem;display:flex;align-items:center}.hero .tx{width:min(1160px,100% - 2.5rem);margin:0 auto;padding:5rem 0;padding-right:calc(40% - (100% - min(1160px,100% - 2.5rem))/2 + 2.5rem)}.hero h1{font-size:clamp(2.3rem,3.9vw,3.9rem);max-width:20ch}.hero .ph{position:absolute;right:0;top:0;bottom:0;width:40%;max-height:none;aspect-ratio:auto}.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--c1),transparent 28%)}}
 .strip{background:var(--gold);color:var(--c1)}
 .strip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
 .strip div{padding:1.1rem .8rem;border-left:1px solid rgba(48,37,29,.25);font:600 .78rem/1.35 var(--sans)}
@@ -164,7 +164,7 @@ mark{background:var(--gold);color:var(--c1);padding:0 .18em;-webkit-box-decorati
 .final .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .final .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,var(--c1))}
 .final .wrap{position:relative;padding-top:1.5rem}
-@media(min-width:900px){.final{padding:0;min-height:40rem;display:flex;align-items:center}.final .bg{position:absolute;top:0;right:0;bottom:0;width:50%;height:auto}.final .bg::after{background:linear-gradient(90deg,var(--c1),transparent 38%)}.final .wrap{padding:7rem 50% 7rem 0}}
+@media(min-width:900px){.final{padding:0;min-height:40rem;display:flex;align-items:center}.final .bg{position:absolute;top:0;right:0;bottom:0;width:44%;height:auto}.final .bg::after{background:linear-gradient(90deg,var(--c1),transparent 38%)}.final .wrap{padding:7rem calc(44% - (100% - min(1160px,100% - 2.5rem))/2 + 2.5rem) 7rem 0}.final h2{font-size:clamp(2rem,3.4vw,3.1rem);max-width:22ch}}
 .final h2{color:var(--white);max-width:21ch}
 .final .lead{margin:1.6rem 0;color:var(--sand)}
 .sign{font:700 clamp(1.5rem,3.6vw,2.2rem)/1.2 var(--serif);color:var(--gold);max-width:26ch;margin-bottom:2rem}
